@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="VIXIGO — creativity for everyone.">
+  <title>VIXIGO — Create without limits</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="nav">
+    <a class="brand" href="#"><span class="brand-mark">F</span> VIXIGO<span class="brand-ai">AI</span></a>
+    <div class="nav-links"><a href="#how">How it works</a><a href="#mission">Our mission</a><a class="nav-cta" href="#create">Try the demo</a></div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="pulse"></span> CREATIVITY SHOULD BE FOR EVERYONE</div>
+      <h1>Your ideas.<br><span>In motion.</span></h1>
+      <p class="hero-copy">Turn imagination into video. A community-first AI video platform built to make creative tools more accessible.</p>
+      <a class="primary-btn" href="#create">Explore the creator <span>↗</span></a>
+      <div class="hero-note">No subscription pitch. Just a better starting point.</div>
+      <div class="orb orb-one"></div><div class="orb orb-two"></div>
+    </section>
+
+    <section class="creator panel" id="create">
+      <div class="section-top"><div><div class="eyebrow">THE CREATOR STUDIO</div><h2>What will you create?</h2></div><span class="demo-tag">INTERFACE PREVIEW</span></div>
+      <label for="prompt">Describe your video</label>
+      <textarea id="prompt" placeholder="A cinematic shot of a quiet mountain lake at sunrise, soft mist drifting over the water..."></textarea>
+      <div class="creator-options">
+        <div><label for="style">Visual style</label><select id="style"><option>Cinematic</option><option>Anime</option><option>Realistic</option><option>3D animation</option><option>Dreamlike</option></select></div>
+        <div><label for="duration">Length</label><select id="duration"><option>5 seconds</option><option>10 seconds</option></select></div>
+        <div><label for="ratio">Aspect ratio</label><select id="ratio"><option>16:9 Landscape</option><option>9:16 Portrait</option><option>1:1 Square</option></select></div>
+      </div>
+      <button class="generate-btn" id="generate">Preview my idea <span>✦</span></button>
+      <p class="disclaimer" id="result" aria-live="polite">This is a front-end demo. AI video generation will be connected after we secure a genuinely free compute option.</p>
+    </section>
+
+    <section class="how" id="how">
+      <div class="eyebrow">A SIMPLE START</div><h2>From a thought to a story.</h2>
+      <div class="steps">
+        <article><span>01</span><h3>Describe it</h3><p>Write the scene you want to bring to life.</p></article>
+        <article><span>02</span><h3>Shape the look</h3><p>Choose a style, format and video length.</p></article>
+        <article><span>03</span><h3>Make it move</h3><p>Our goal is to make generation accessible with fair free usage.</p></article>
+      </div>
+    </section>
+
+    <section class="mission panel" id="mission"><div class="eyebrow">WHY WE EXIST</div><h2>Talent is everywhere.<br><span>Access should be too.</span></h2><p>VIXIGO is being built for students, artists, small creators and curious minds who deserve a chance to create — even when expensive subscriptions are out of reach.</p></section>
+  </main>
+  <footer><a class="brand" href="#"><span class="brand-mark">F</span> VIXIGO<span class="brand-ai">AI</span></a><span>Built for everyone, one step at a time.</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
